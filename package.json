@@ -1,0 +1,15 @@
+{
+  "name": "hanzala",
+  "version": "1.0.0",
+  "description": "npm is an amazing package",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "hanzala",
+  "license": "ISC",
+  "dependencies": {
+    "@angular/cli": "^18.1.2",
+    "express": "^4.19.2"
+  }
+}
